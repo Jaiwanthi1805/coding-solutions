@@ -56,9 +56,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1.11 s  
+**Runtime:** 1.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T10:59:49.850Z  
+**Submitted:** 2026-12-26T11:06:37.821Z  
 
 ```java
 import java.util.*;
@@ -80,7 +80,7 @@ class Main {
 
             int count = 1;
 
-            System.out.print("");
+            
 
             for (int i = 1; i < n; i++) {
                 if (a[i] != a[i - 1]) {
